@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#090b10" />
+    <title>ScreenPilot AI</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="mobile-app">
+      <header class="mobile-header">
+        <img src="assets/logo.svg" alt="" class="logo" />
+        <div>
+          <h1>ScreenPilot AI</h1>
+          <p id="status">Ready</p>
+        </div>
+      </header>
+
+      <section class="card">
+        <h2>Screen Sharing</h2>
+        <p id="permStatus" class="badge warn">Permission not granted</p>
+        <button id="btnShare" class="btn primary">Start Screen Share</button>
+        <button id="btnStopShare" class="btn danger" hidden>Stop Sharing</button>
+        <button id="btnOverlay" class="btn secondary">Enable Floating Bubble</button>
+        <img id="preview" alt="Screen preview" hidden />
+      </section>
+
+      <section class="card settings">
+        <h2>Settings</h2>
+        <label class="row"><span>Screen monitoring</span><input type="checkbox" id="setMonitor" /></label>
+        <label class="row"><span>Voice</span><input type="checkbox" id="setVoice" checked /></label>
+        <label class="field">Bubble size
+          <select id="setBubbleSize">
+            <option value="small">Small</option>
+            <option value="medium" selected>Medium</option>
+            <option value="large">Large</option>
+          </select>
+        </label>
+        <label class="field">Language
+          <select id="setLanguage">
+            <option value="en-US">English (US)</option>
+            <option value="es-ES">Español</option>
+            <option value="fr-FR">Français</option>
+            <option value="de-DE">Deutsch</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="card chat">
+        <h2>Live Guidance</h2>
+        <div id="messages" class="messages"></div>
+        <form id="chatForm" class="composer">
+          <input id="input" placeholder="Ask ScreenPilot…" autocomplete="off" />
+          <button type="submit">Send</button>
+        </form>
+        <button id="btnMic" class="btn mic">Hold to Talk</button>
+      </section>
+    </div>
+
+    <div id="modal" class="modal" hidden>
+      <div class="modal-card">
+        <h3>Allow Screen Sharing?</h3>
+        <p>ScreenPilot AI uses Android MediaProjection to analyze your screen. Nothing is captured until you tap Allow.</p>
+        <button id="modalAllow" class="btn primary">Allow</button>
+        <button id="modalDeny" class="btn ghost">Cancel</button>
+      </div>
+    </div>
+
+    <script src="capacitor.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

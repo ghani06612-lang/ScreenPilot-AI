@@ -1,0 +1,45 @@
+html, body {
+  margin: 0; height: 100%; background: transparent; overflow: hidden;
+  font-family: "Segoe UI", system-ui, sans-serif; color: #f0f3fa;
+}
+
+.drag { -webkit-app-region: drag; }
+
+.panel-shell {
+  height: 100vh; display: flex; flex-direction: column;
+  background: rgba(12, 15, 22, 0.94); border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 18px; overflow: hidden; backdrop-filter: blur(18px);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+}
+
+.panel-header {
+  display: flex; gap: 10px; align-items: center; padding: 14px 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  background: linear-gradient(135deg, rgba(108,140,255,0.12), rgba(56,217,255,0.06));
+}
+.panel-logo { width: 32px; height: 32px; }
+.panel-header strong { display: block; font-size: 14px; }
+.panel-header span { font-size: 11px; color: #8b95a8; }
+
+.panel-messages {
+  flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px;
+}
+.panel-msg {
+  padding: 10px 12px; border-radius: 12px; font-size: 13px; line-height: 1.5; white-space: pre-wrap;
+}
+.panel-msg.user { align-self: flex-end; background: #24304d; max-width: 85%; }
+.panel-msg.assistant { align-self: flex-start; background: #151a26; border: 1px solid rgba(255,255,255,0.06); max-width: 92%; }
+.panel-msg.live { border-left: 3px solid #38d9ff; }
+
+.panel-composer {
+  display: flex; gap: 8px; padding: 12px; border-top: 1px solid rgba(255,255,255,0.07);
+  -webkit-app-region: no-drag;
+}
+.panel-composer input {
+  flex: 1; border: 1px solid rgba(255,255,255,0.08); background: #111520;
+  color: #f0f3fa; border-radius: 12px; padding: 10px 12px; font: inherit; outline: none;
+}
+.btn-send {
+  width: 40px; border: none; border-radius: 12px; cursor: pointer;
+  background: linear-gradient(135deg, #4f73ff, #7b5cff); color: white; font-size: 18px;
+}

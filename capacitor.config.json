@@ -1,0 +1,16 @@
+{
+  "appId": "com.screenpilot.ai",
+  "appName": "ScreenPilot AI",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  },
+  "plugins": {
+    "ScreenCapture": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;"
+    />
+    <title>ScreenPilot Bubble</title>
+    <link rel="stylesheet" href="bubble.css" />
+  </head>
+  <body>
+    <div class="bubble-wrap">
+      <button type="button" class="bubble-close no-drag" id="btnClose" title="Hide bubble">×</button>
+      <div id="bubble" class="bubble drag" title="ScreenPilot AI — right-click for menu">
+        <img src="../../assets/logo.svg" alt="ScreenPilot" class="bubble-logo" />
+        <span id="bubbleRing" class="bubble-ring"></span>
+        <span id="bubblePulse" class="bubble-pulse"></span>
+      </div>
+    </div>
+    <div class="bubble-ctx no-drag" id="bubbleCtx" hidden>
+      <button data-action="open-main">Show Main Window</button>
+      <button data-action="hide-bubble">Hide Bubble</button>
+      <button data-action="start-screen">Start Screen Sharing</button>
+      <button data-action="stop-screen">Stop Screen Sharing</button>
+      <button data-action="toggle-voice">Voice On/Off</button>
+      <button data-action="new-chat">New Chat</button>
+      <button data-action="open-settings">Settings</button>
+      <button data-action="exit">Exit</button>
+    </div>
+    <script src="bubble.js"></script>
+  </body>
+</html>

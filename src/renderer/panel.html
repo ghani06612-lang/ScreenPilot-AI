@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;"
+    />
+    <title>ScreenPilot Panel</title>
+    <link rel="stylesheet" href="panel.css" />
+  </head>
+  <body>
+    <div class="panel-shell">
+      <header class="panel-header drag">
+        <img src="../../assets/logo.svg" alt="" class="panel-logo" />
+        <div>
+          <strong>ScreenPilot AI</strong>
+          <span id="panelStatus">Ready</span>
+        </div>
+      </header>
+      <div id="panelMessages" class="panel-messages"></div>
+      <form id="panelForm" class="panel-composer">
+        <input id="panelInput" placeholder="Ask about your screen…" autocomplete="off" />
+        <button type="submit" class="btn-send">→</button>
+      </form>
+    </div>
+    <script src="voice.js"></script>
+    <script src="panel.js"></script>
+  </body>
+</html>
